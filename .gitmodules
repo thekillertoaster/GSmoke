@@ -1,0 +1,3 @@
+[submodule "external/GarrysMod"]
+	path = external/GarrysMod
+	url = git@github.com:danielga/garrysmod_common.git
